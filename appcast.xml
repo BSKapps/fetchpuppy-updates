@@ -6,6 +6,44 @@
         <description>Most recent updates to Fetch Puppy</description>
         <language>en</language>
         <item>
+            <title>2.11</title>
+            <pubDate>Mon, 14 Dec 2026 16:15:15 +1100</pubDate>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>2.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p style="font-weight:600;margin:12px 0 6px">What's New</p>
+<ul>
+<li style="margin-bottom:6px">Right-click a download, or a whole tab, to get it again in another format</li>
+<li style="margin-bottom:6px">CSV track lists exported from other apps now load, with headers such as Track Name and Artist Name, including files saved from Excel</li>
+<li style="margin-bottom:6px">Apple Music playlist songs are tagged with their own album and cover</li>
+<li style="margin-bottom:6px">The Downloads list follows the songs being downloaded, and stays where you put it once you scroll away</li>
+<li style="margin-bottom:6px">YouTube playlist rows show each video's length and file size</li>
+<li style="margin-bottom:6px">Quicker YouTube link lookups and Search previews</li>
+<li style="margin-bottom:6px">Download engine updated for the latest YouTube changes</li>
+</ul>
+<p style="font-weight:600;margin:12px 0 6px">Fixes</p>
+<ul>
+<li style="margin-bottom:6px">An age-restricted video now says so in its row, and the next best match is tried</li>
+<li style="margin-bottom:6px">Songs by artists with short names, such as U2, are checked against the artist again</li>
+<li style="margin-bottom:6px">Quitting during a download no longer leaves it running in the background</li>
+<li style="margin-bottom:6px">A link that failed or was cancelled can be added again</li>
+<li style="margin-bottom:6px">Opening Settings during a search no longer clears the results</li>
+<li style="margin-bottom:6px">Search keeps its viewed marks and your place in the results when you leave the page</li>
+<li style="margin-bottom:6px">Downloads keeps the selected tab and your place in each list when you leave the page</li>
+<li style="margin-bottom:6px">The scroll bar stays visible and can be dragged</li>
+<li style="margin-bottom:6px">Search previews fail less often</li>
+<li style="margin-bottom:6px">Titles with unusual characters are no longer cut short</li>
+<li style="margin-bottom:6px">Clearer messages when Spotify or Apple Music cannot be reached</li>
+</ul>
+<p style="font-weight:600;margin:12px 0 6px">Known Issues</p>
+<ul>
+<li style="margin-bottom:6px">Some Instagram, Facebook and Vimeo videos only download while you are logged in to them in the browser Fetch Puppy uses, shown in Settings</li>
+</ul>
+            ]]></description>
+            <enclosure url="https://github.com/BSKapps/fetchpuppy-updates/releases/download/v2.11/Fetch.Puppy.2.11.zip" length="79960120" type="application/octet-stream" sparkle:edSignature="0/ehRwzu4oQTWjnA4CScvb9vhQMftCRjKFCo0DvfuQzv/NrT3IE8SmZa8SFRM7Evwq5CwXZY9rKC8zsz7dJYBQ=="/>
+        </item>
+        <item>
             <title>2.10</title>
             <pubDate>Sat, 14 Nov 2026 20:45:25 +1100</pubDate>
             <sparkle:version>18</sparkle:version>
